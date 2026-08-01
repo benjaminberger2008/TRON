@@ -32,3 +32,4 @@ R - Regenerate Level (not recommended unless you want to)
 I am not going to continue updating this game, however, if you wish do fork it, feel free to do so, just provide credit. 
 
 The verification code is `B8A3E7`
+<img width="1919" height="1079" alt="Screenshot 2026-05-05 174212" src="https://github.com/user-attachments/assets/6e90e3b7-1801-41fb-8491-df0bd9ad73ef" />
