@@ -1,3 +1,4 @@
+<img width="1919" height="1079" alt="Screenshot 2026-05-05 174113" src="https://github.com/user-attachments/assets/c32c7b76-c4d9-4677-863d-2c110f1bb490" />
 # TRON
 ## Instructions to play
 1. Install Windows Terminal (if you cannot do so, you can download a portable version from here https://github.com/asheroto/Terminal-Portable
